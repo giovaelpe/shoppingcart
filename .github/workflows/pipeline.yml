@@ -1,0 +1,12 @@
+name: Hello World
+on:
+    push:
+        branches:
+            - main
+            - actions
+jobs:
+    hello_world:
+        runs-on: ubuntu-latest
+        steps:
+          - name: say hello
+            run: echo "Hello World"
