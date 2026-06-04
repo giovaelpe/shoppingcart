@@ -10,3 +10,8 @@ jobs:
         steps:
           - name: say hello
             run: echo "Hello World"
+    lists_files:
+        runs-on: ubuntu-latest
+        steps:
+          - name: lists files
+            run: ls
